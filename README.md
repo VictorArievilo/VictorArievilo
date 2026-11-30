@@ -1,6 +1,5 @@
 # Victor O.
-
-* **Founder of codebot.** — WhatsApp automation bots for local businesses.
+* **Founder of codebot.** (Business automation & chatbots)
 * Computer Engineering Student at Universidade Católica de Petrópolis (UCP).
 * Python, C & C++ — Automation, scripting, logic and data analysis foundations.
 * CS50's Introduction to Programming with Python (CS50P) at Harvard University (HarvardX).
